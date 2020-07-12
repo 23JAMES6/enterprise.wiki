@@ -1,0 +1,2 @@
+Welcome to the enterprise wiki!
+此项目使用JSP和servlet技术实现简单的企业人事管理系统
